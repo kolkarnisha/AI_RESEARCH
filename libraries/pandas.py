@@ -16,3 +16,31 @@ but in pandas we can make sql work easy
 
 '''
 !pip install pandas
+
+
+pip install openpyxl
+
+
+
+# !pip install pandas   these are prerequisites
+# pip install openpyxl
+import pandas as nisha
+#lets dicuss about the series and data frames
+# a series is one dimensional labeled data sttructure
+#a=numpy.array([1,2,3,4,5])  this is one dimensional datastructure
+j=nisha.Series([1,2,3,4,5])  #indexed labeled data structure
+print(j)
+''' DIFFERENCE BETWEEN NUMPAY AND SERIES ARRAY
+numpy array doesnt have labelling or indexing
+series are labeled and indexed one dimensional structure'''
+#series where 0,1,2,3.. are indexes and 1,2,3 arevalues and int64 is datataype
+#mentioning indexes to series 
+''' here we can keep indexes manually for series'''
+sunny=nisha.Series([1,2,3,4,5],index=[10,20,30,40,50])
+#we should give same proportion of length and indexes , it should match with length soo no error
+print(sunny)
+
+
+
+
+
