@@ -58,6 +58,76 @@ print(p)
    each cell contains a value
    '''
 
+# real time dataset
+# creating a dataset for our business
+import pandas as nzj
+print(nzj.__version__)
+data={"order_id":[100,101,102,103,104,105],
+      "customer":["nis","nisha","taj","zareentaj","nishazareentaj","niza"],
+      "category":["shopping","grocries","online_shopping","electronics","snacks","furniture"],
+      "products":["mobile","dal","door_curtain","air conditioner","chocolates","sofaset"],
+      "quantity":[1,"1kg",2,1,10,1],
+      "city":["bangalore","hyderabad","bkk","delhi","bkk","mpl"]}
+data=nzj.DataFrame(data)
+print(data)
+#data inspection
+''' inspection is nothing but like a data understnding before generating values
+like revenue and sales etc'''
+
+
+
+import pandas as pd
+
+data = {
+    "Order_ID": [101, 102, 103, 104, 105, 106, 107, 108],
+    "Customer": [
+        "Rahul", "Priya", "Arjun", "Sneha",
+        "Rahul", "Kiran", "Priya", "Varun"
+    ],
+    "City": [
+        "Bangalore", "Hyderabad", "Chennai", "Bangalore",
+        "Hyderabad", "Chennai", "Bangalore", "Pune"
+    ],
+    "Category": [
+        "Electronics", "Fashion", "Electronics", "Furniture",
+        "Fashion", "Electronics", "Furniture", "Fashion"
+    ],
+    "Product": [
+        "Laptop", "Shoes", "Mobile", "Chair",
+        "Shirt", "Headphones", "Table", "Watch"
+    ],
+    "Price": [50000, 2500, 20000, 8000, 1500, 3000, 6000, 4000],
+    "Quantity": [1, 2, 1, 2, 3, 2, 1, 2],
+    "Status": [
+        "Delivered", "Delivered", "Pending", "Delivered",
+        "Cancelled", "Delivered", "Delivered", "Pending"
+    ]
+}
+
+df = pd.DataFrame(data)
+
+# print(df)
+df.head()  # Display the first 5 rows
+df.tail()
+df.head(2)
+df.tail(3)
+df.shape  # dont write brackets , typeerror - tuple object
+df.columns #returns column names 
+df.info()  # returns all information
+df.describe
+df.aggregate
+df.cummax
+df.align
+df.describe()
+df["City"]
+# df[["City"],["Status"],["Quantity"]]
+print(df[["City", "Price", "Status"]])
+
+print(df[["City", "Price", "Status"]]) # keep in double squared brackets
+
+
+
+
 
 
 
