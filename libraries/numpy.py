@@ -7,7 +7,7 @@ print("most of jobs are in dataengineering, no datascientist roles , only data e
 now lets get in and slowly get into advanced python'''
 '''find total , heighest,lowes, avg '''
 sales=[10000,20000,89897,8765,89798989,987654]
-total=0
+total=0 
 sum(sales)
 max(sales)
 min(sales)
