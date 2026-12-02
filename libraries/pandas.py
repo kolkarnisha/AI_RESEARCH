@@ -42,5 +42,26 @@ print(sunny)
 
 
 
+''' # ***data frame***
+### it defines with two dimensional labelled data strucure with rows and colums
+## *important interveiw question difference beteen tables and dataframe*
+##### tables are without label/indexing just a rows and column structure whereas dataframes will have'''
+
+''' DATA FRAME'''
+# example of dataframe
+g={"products":["mobile","laptop","biscuits"],"price":["20k","89k","10$"]}
+print(g)
+p=nisha.DataFrame(g)
+print(p)
+''' each row reprsents a record, 
+   similarly a each column represents a variable or key
+   each cell contains a value
+   '''
+
+
+
+
+
+
 
 
